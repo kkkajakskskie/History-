@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>История России — подготовка к коллоквиуму</title>
+<style>
+:root{--bg:#f5f6fa;--card:#fff;--ink:#202338;--muted:#73788c;--accent:#6257d9;--accent2:#eeeaff;--line:#e7e8f0;--good:#198754;--bad:#d65353;--shadow:0 12px 35px rgba(34,32,74,.09)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+header{background:linear-gradient(125deg,#5147c8,#8276ef);color:#fff;padding:28px 18px 24px}
+.wrap{max-width:980px;margin:auto}header h1{font-size:clamp(22px,4vw,32px);margin:0 0 6px}header p{margin:0;color:#e9e7ff}
+main{max-width:980px;margin:20px auto;padding:0 14px 50px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px}
+.tab{border:1px solid var(--line);background:#fff;color:var(--muted);padding:11px 15px;border-radius:13px;white-space:nowrap;font-weight:650;cursor:pointer}
+.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.panel{display:none}.panel.active{display:block}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0 16px}
+h2{font-size:22px;margin:8px 0 4px}.sub{color:var(--muted);margin:0}
+.controls{display:flex;gap:8px;flex-wrap:wrap}
+button,select,input{font:inherit}button{cursor:pointer}
+.btn{border:0;border-radius:11px;padding:10px 14px;background:var(--accent);color:white;font-weight:650}
+.btn.light{background:var(--accent2);color:var(--accent)}.btn.outline{background:white;color:var(--ink);border:1px solid var(--line)}
+select,input{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff;color:var(--ink)}
+.progress{height:7px;background:#e6e6f0;border-radius:10px;overflow:hidden;margin:14px 0}.progress>div{height:100%;background:var(--accent);width:0;transition:.2s}
+.counter{color:var(--muted);font-size:14px}
+.flash-wrap{perspective:1200px;margin:16px auto;max-width:720px}
+.flash{height:310px;position:relative;transform-style:preserve-3d;transition:transform .48s;cursor:pointer}
+.flash.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:22px;background:var(--card);box-shadow:var(--shadow);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px;text-align:center}
+.face.back{transform:rotateY(180deg);background:#fff}
+.face .label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:750;margin-bottom:14px}
+.face .content{font-size:clamp(19px,3vw,25px);font-weight:650;max-width:620px;white-space:pre-line}
+.face.back .content{font-size:clamp(15px,2.3vw,18px);font-weight:450;line-height:1.6}
+.hint{text-align:center;color:var(--muted);font-size:13px}
+.card-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:15px 0}
+.card-actions .btn{min-width:112px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:0 4px 15px rgba(30,30,70,.04)}
+.tile h3{margin:0 0 8px;font-size:17px}.tile p{margin:0;color:var(--muted);font-size:14px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);margin:15px 0}
+.qa .question{font-size:clamp(19px,3vw,24px);font-weight:700;margin:8px 0 18px}
+.answer{display:none;border-top:1px solid var(--line);padding-top:16px;white-space:pre-line;line-height:1.65}
+.answer.show{display:block}
+.answer strong{color:var(--accent)}
+.self{display:none;gap:8px;flex-wrap:wrap;margin-top:16px}.self.show{display:flex}
+.smallnote{font-size:13px;color:var(--muted)}
+.list{padding-left:20px}.list li{margin:8px 0}
+.searchrow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.searchrow input{flex:1;min-width:190px}
+.tag{display:inline-block;padding:4px 9px;border-radius:20px;background:var(--accent2);color:var(--accent);font-size:12px;font-weight:700}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:15px}
+@media(max-width:600px){.flash{height:350px}.face{padding:20px}.topline{align-items:flex-start}.qa{padding:17px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>История России до XX века</h1><p>Интерактивная подготовка · единое централизованное государство · Россия в XVI веке</p></div></header>
+<main>
+<nav class="tabs" aria-label="Разделы">
+<button class="tab active" data-tab="terms">① Термины</button>
+<button class="tab" data-tab="organs">③ Органы власти</button>
+<button class="tab" data-tab="colloquium">Коллоквиум</button>
+<button class="tab" data-tab="extra">Доп. вопросы</button>
+</nav>
+
+<section id="terms" class="panel active">
+<div class="topline"><div><h2>Исторические термины</h2><p class="sub">Карточки в стиле Quizlet: нажми на карточку, чтобы увидеть ответ.</p></div><div class="controls"><button class="btn light" onclick="shuffle('terms')">Перемешать</button></div></div>
+<div class="counter" id="termsCount"></div><div class="progress"><div id="termsProgress"></div></div>
+<div class="flash-wrap"><div class="flash" id="termsFlash" onclick="flip('termsFlash')"><div class="face front"><div class="label">Термин</div><div class="content" id="termsFront"></div></div><div class="face back"><div class="label">Определение</div><div class="content" id="termsBack"></div></div></div></div>
+<p class="hint">Нажми на карточку или «Показать ответ»</p>
+<div class="card-actions"><button class="btn outline" onclick="prev('terms')">← Назад</button><button class="btn light" onclick="flip('termsFlash')">Показать ответ</button><button class="btn" onclick="next('terms')">Дальше →</button></div>
+<div class="card-actions"><button class="btn light" onclick="mark('terms',true)">Знаю ✓</button><button class="btn outline" onclick="mark('terms',false)">Повторить ещё</button></div>
+</section>
+
+<section id="organs" class="panel">
+<div class="topline"><div><h2>Задание 3. Органы государственной власти</h2><p class="sub">Учи орган, его социальный состав и функции. Переворачивай карточки.</p></div><button class="btn light" onclick="shuffle('organs')">Перемешать</button></div>
+<div class="counter" id="organsCount"></div><div class="progress"><div id="organsProgress"></div></div>
+<div class="flash-wrap"><div class="flash" id="organsFlash" onclick="flip('organsFlash')"><div class="face front"><div class="label">Орган власти</div><div class="content" id="organsFront"></div></div><div class="face back"><div class="label">Состав и функции</div><div class="content" id="organsBack"></div></div></div></div>
+<p class="hint">На лицевой стороне — название органа. На обратной — кто входил и чем занимался.</p>
+<div class="card-actions"><button class="btn outline" onclick="prev('organs')">← Назад</button><button class="btn light" onclick="flip('organsFlash')">Показать ответ</button><button class="btn" onclick="next('organs')">Дальше →</button></div>
+<div class="card-actions"><button class="btn light" onclick="mark('organs',true)">Знаю ✓</button><button class="btn outline" onclick="mark('organs',false)">Повторить ещё</button></div>
+</section>
+
+
+
+<section id="colloquium" class="panel">
+<div class="topline"><div><h2>Вопросы для коллоквиума</h2><p class="sub">Сначала ответь вслух своими словами. Затем открой пример полного ответа.</p></div><div class="controls"><button class="btn light" onclick="shuffle('colloquium')">Перемешать</button></div></div>
+<div class="searchrow"><input id="colSearch" placeholder="Найти вопрос…" oninput="renderQA('colloquium')"><select id="colMode" onchange="renderQA('colloquium')"><option value="all">Все вопросы</option><option value="unanswered">Ещё не повторяла</option></select></div>
+<div class="counter" id="colloquiumCount"></div><div class="progress"><div id="colloquiumProgress"></div></div>
+<div id="colloquiumCard"></div>
+</section>
+
+<section id="extra" class="panel">
+<div class="topline"><div><h2>Дополнительные вопросы</h2><p class="sub">Короткие проверочные вопросы на даты, личности и понятия.</p></div><button class="btn light" onclick="shuffle('extra')">Перемешать</button></div>
+<div class="searchrow"><input id="extraSearch" placeholder="Найти вопрос…" oninput="renderQA('extra')"></div>
+<div class="counter" id="extraCount"></div><div class="progress"><div id="extraProgress"></div></div>
+<div id="extraCard"></div>
+</section>
+<footer>Подсказка: лучше проговаривать ответы вслух, не подглядывая. Сайт запоминает отметки только пока открыта эта вкладка.</footer>
+</main>
+<script>
+const terms=[
+["Ближняя дума","Узкий круг наиболее приближённых к царю советников, с которыми он обсуждал важнейшие государственные вопросы. При Иване IV в неё входили доверенные бояре и другие приближённые люди."],
+["Боярская дума","Высший совещательный орган при великом князе, а позднее при царе. В неё входили представители высшей знати — бояре и окольничие. Участвовала в решении вопросов внутренней и внешней политики, законодательства, управления и суда."],
+["Вотчина","Наследственное земельное владение, принадлежавшее владельцу на праве собственности. Его можно было передавать по наследству, продавать и дарить."],
+["Заповедные годы","Годы, когда государство запрещало крестьянам переходить от одного землевладельца к другому даже в установленный срок — Юрьев день. Первые такие ограничения ввели при Иване IV в 1581 году."],
+["Земский собор","Сословно-представительное собрание в Русском государстве XVI–XVII веков. В него входили представители духовенства, Боярской думы, дворянства и верхушки посадского населения. Обсуждались важнейшие государственные вопросы."],
+["Кормления","Система содержания местных наместников и волостелей за счёт сборов с населения управляемых ими территорий. Часто приводила к злоупотреблениям и вымогательству."],
+["Крепостное право","Система зависимости крестьян от землевладельцев, при которой крестьяне постепенно теряли право свободно переходить от одного хозяина к другому. Окончательно закрепилось в XVII веке."],
+["Местничество","Порядок назначения на государственные и военные должности с учётом знатности рода и положения предков."],
+["Опричнина","Внутренняя политика Ивана IV в 1565–1572 годах. Царь разделил государство на опричнину и земщину, создал особый аппарат управления и войско. Сопровождалась репрессиями, конфискациями земель и разорением населения."],
+["Самодержавие","Форма правления, при которой верховная власть сосредоточена в руках одного правителя. В России укреплялось по мере централизации государства."],
+["Сословно-представительная монархия","Форма правления, при которой монарх сохраняет верховную власть, но при решении важнейших государственных вопросов опирается на представителей различных сословий. В России связана с деятельностью Земских соборов."],
+["Подданство","Правовая связь человека с государством и его верховным правителем. Подданный обязан соблюдать законы и выполнять установленные государством обязанности."],
+["Флорентийская уния","Соглашение 1439 года об объединении католической и православной церквей под верховенством Папы Римского. Московская Русь не приняла унию; митрополит Исидор, поддержавший её, после возвращения в Москву в 1441 году был отвергнут."],
+["Урочные годы","Установленный государством срок, в течение которого помещик мог разыскивать и возвращать крестьян, ушедших от него. В 1597 году при Фёдоре Ивановиче установили пятилетний срок сыска беглых крестьян."]
+];
+const organs=[
+["Боярская дума","Состав: бояре, окольничие и думные дворяне — представители высшей знати, знатных княжеских и боярских родов.\n\nФункции: помогала царю управлять государством; участвовала в обсуждении законов, войны и мира, внешней политики, управления и суда."],
+["Избранная рада","Состав: круг приближённых Ивана IV из представителей знати и духовенства. Среди известных участников — Алексей Адашев, Сильвестр, Андрей Курбский и митрополит Макарий.\n\nФункции: разрабатывала и проводила реформы, укрепляла центральную власть, совершенствовала армию, суд, налогообложение и местное управление.\n\nВажно: это не официальное учреждение, а круг советников 1540–1550-х годов."],
+["Земский собор","Состав: представители Боярской думы, высшее духовенство, дворяне, служилые люди и верхушка посадского населения.\n\nФункции: обсуждение важнейших вопросов внутренней и внешней политики, войны и мира, налогов; иногда — избрание государя.\n\nПервым Земским собором традиционно считают Собор примирения 1549 года."],
+["Приказы","Состав: дьяки и подьячие — государственные служащие.\n\nФункции: центральные органы управления отдельными сферами государственной жизни.\n\nПримеры: Посольский приказ — внешняя политика; Разрядный — военная служба и назначение воевод; Поместный — земельные владения и поместья."],
+["Губные избы","Состав: выборные губные старосты и их помощники, преимущественно из служилых землевладельцев — дворян и детей боярских.\n\nФункции: борьба с опасными уголовными преступлениями — разбоем, грабежами и убийствами; расследования, розыск преступников и уголовный суд."],
+["Земские избы","Состав: выборные представители местного населения — земские старосты и целовальники; обычно посадские люди и состоятельные крестьяне.\n\nФункции: местное хозяйство, сбор налогов, учёт населения, торговля и решение хозяйственных вопросов."]
+];
+const causes=[
+["Экономические",["Развитие земледелия, ремёсел и торговли требовало объединения русских земель и расширения хозяйственных связей.","Раздробленность мешала развитию единого внутреннего рынка и затрудняла торговлю между княжествами."]],
+["Политические",["Необходимость преодоления феодальной раздробленности и объединения русских земель вокруг сильной центральной власти.","Необходимость совместной защиты от внешних противников, прежде всего Золотой Орды и Великого княжества Литовского."]],
+["Социальные",["Служилые люди и дворяне были заинтересованы в сильной центральной власти, которая могла обеспечить им землю и защиту.","Население стремилось к прекращению междоусобных войн и установлению единого порядка управления."]],
+["Духовные",["Православная церковь стремилась к объединению русских земель вокруг единого православного центра.","Укреплялся авторитет Москвы как центра православия и распространялась идея особого предназначения русского государства."]]
+];
+const colloquium=[
+["Почему именно Москва стала центром борьбы за образование централизованного государства?","Москва стала центром объединения благодаря выгодному географическому положению, экономическому развитию и политике московских князей.\n\nОна находилась на пересечении торговых путей и была относительно защищена от внешних нападений. Перенос митрополичьей кафедры укрепил её религиозный авторитет.\n\nИван Калита укрепил экономическое положение Москвы. Иван III присоединил Новгород и Тверь. После стояния на реке Угре в 1480 году Русь освободилась от ордынской зависимости. Москва стала политическим, экономическим и религиозным центром объединения русских земель."],
+["Назовите причины и особенности создания русского централизованного государства.","Причины: необходимость преодоления раздробленности, развитие торговли и хозяйства, защита от внешних врагов и стремление московских князей укрепить свою власть.\n\nОбъединение происходило вокруг Москвы — другие земли присоединяли военным и дипломатическим путём. Главную роль сыграли Иван III и Василий III. При Иване III присоединили Новгород (1478) и Тверь (1485), а в 1480 году завершилась ордынская зависимость. Василий III присоединил Псков, Смоленск и Рязань.\n\nК началу XVI века сложилось единое централизованное государство."],
+["Охарактеризуйте политический строй Российского государства в XVI веке.","В XVI веке Россия была централизованной монархией с сильной властью царя. В 1547 году Иван IV первым из московских правителей официально венчался на царство.\n\nПри царе действовала Боярская дума. В начале его правления важную роль играла Избранная рада. В 1549 году появился Земский собор — собрание представителей разных сословий. Центральное управление постепенно перешло к системе приказов.\n\nНа местах действовали губные и земские избы. Усиливалась центральная власть и укреплялось самодержавие."],
+["В чём смысл теории «Москва — Третий Рим»?","Теория связана с православным монахом Филофеем, который сформулировал её в начале XVI века.\n\nПервым Римом считался древний Рим, вторым — Константинополь, павший в 1453 году. Москва объявлялась третьим центром православного мира и наследницей прежних христианских столиц.\n\nСмысл идеи — после падения Константинополя Москва должна сохранить православную веру. Теория укрепляла авторитет московского государя и подчёркивала религиозное значение русского государства."],
+["Чем был обусловлен переход власти к опричнине?","Иван IV стремился укрепить личную власть и ослабить влияние боярской знати. Отношения царя с Избранной радой ухудшились. После смерти первой жены Анастасии в 1560 году и бегства князя Андрея Курбского в Литву усилились подозрения царя в измене.\n\nВ 1564 году Иван IV уехал в Александровскую слободу. После переговоров с представителями Москвы он вернулся, получив особые полномочия.\n\nВ 1565 году государство разделили на опричнину и земщину. Опричнина находилась под личным управлением царя и сопровождалась репрессиями, конфискациями земель и разорением населения. Она усилила личную власть царя, но нанесла ущерб стране."],
+["Назовите основные этапы закрепощения крестьян.","Закрепощение происходило постепенно.\n\n1. 1497 год — Судебник Ивана III ограничил переход крестьян Юрьевым днём; нужно было платить пожилое.\n2. 1550 год — Судебник Ивана IV сохранил правило и увеличил размер пожилого.\n3. 1581 год — введение заповедных лет, когда переход временно запрещался.\n4. 1597 год — установление пятилетнего срока сыска беглых крестьян, то есть урочных лет.\n5. 1649 год — Соборное уложение установило бессрочный сыск беглых крестьян.\n\nВ результате крестьяне окончательно потеряли право свободного перехода."]
+];
+const extra=[
+["Когда образовалось единое централизованное Российское государство?","Основы единого государства сложились при Иване III в конце XV века. При Василии III объединение основных русских земель продолжилось и в основном завершилось."],
+["Кто такой Иван III?","Великий князь Московский, правил в 1462–1505 годах. Расширил территорию государства, присоединил Новгород и Тверь, добился освобождения от ордынской зависимости; при нём приняли Судебник 1497 года."],
+["Кто такой Василий III?","Сын Ивана III, великий князь Московский, правил в 1505–1533 годах. Продолжил объединение русских земель, присоединил Псков, Смоленск и Рязань."],
+["Кто такой Иван IV Грозный?","Первый русский царь, правил в 1547–1584 годах. При нём провели реформы, расширили территорию государства, приняли Судебник 1550 года и ввели опричнину."],
+["Что такое Судебник 1497 года?","Единый свод законов, принятый при Иване III. Регулировал судопроизводство и управление, ограничивал переход крестьян Юрьевым днём."],
+["Что такое Судебник 1550 года?","Свод законов, принятый при Иване IV. Уточнил порядок судопроизводства, усилил контроль центральной власти над местным управлением и увеличил размер платы за переход крестьян."],
+["Когда началась и закончилась опричнина?","Опричнина продолжалась с 1565 по 1572 год."],
+["Кто входил в Избранную раду?","Среди наиболее известных участников — Алексей Адашев, священник Сильвестр, князь Андрей Курбский и митрополит Макарий."],
+["Чем отличалась вотчина от поместья?","Вотчина — наследственное земельное владение, которым владелец мог распоряжаться как собственностью. Поместье предоставлялось государством за службу и первоначально не считалось свободно наследуемой собственностью."],
+["Чем отличались губные и земские избы?","Губные избы занимались уголовными преступлениями, прежде всего разбоем и убийствами. Земские избы отвечали за хозяйственные вопросы, сбор налогов и местное управление."]
+];
+let decks={terms,organs,colloquium,extra},indices={terms:0,organs:0,colloquium:0,extra:0},known={terms:new Set(),organs:new Set(),colloquium:new Set(),extra:new Set()},orders={};
+Object.keys(decks).forEach(k=>orders[k]=decks[k].map((_,i)=>i));
+function current(k){return decks[k][orders[k][indices[k]]]}
+function update(k){let c=current(k);document.getElementById(k+'Front').textContent=c[0];document.getElementById(k+'Back').textContent=c[1];document.getElementById(k+'Flash').classList.remove('flipped');document.getElementById(k+'Count').textContent=`Карточка ${indices[k]+1} из ${decks[k].length} · Отмечено «знаю»: ${known[k].size}`;document.getElementById(k+'Progress').style.width=(known[k].size/decks[k].length*100)+'%'}
+function flip(id){document.getElementById(id).classList.toggle('flipped')}
+function next(k){indices[k]=(indices[k]+1)%decks[k].length;update(k)}
+function prev(k){indices[k]=(indices[k]-1+decks[k].length)%decks[k].length;update(k)}
+function mark(k,yes){let id=orders[k][indices[k]];if(yes)known[k].add(id);else known[k].delete(id);next(k)}
+function shuffle(k){for(let i=orders[k].length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[orders[k][i],orders[k][j]]=[orders[k][j],orders[k][i]]}indices[k]=0;if(k==='colloquium'||k==='extra')renderQA(k);else update(k)}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.panel').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.tab).classList.add('active')}));
+function buildCauses(){document.getElementById('causeGrid').innerHTML=causes.map((c,i)=>`<div class="tile"><span class="tag">${c[0]}</span><h3>${c[0]}е причины</h3><ol class="list">${c[1].map(x=>`<li>${x}</li>`).join('')}</ol><button class="btn light" onclick="this.textContent=this.textContent==='Скрыть'?'Повторить вслух':'Скрыть'">Повторить вслух</button></div>`).join('')}
+function renderQA(k){let search=(document.getElementById(k==='colloquium'?'colSearch':'extraSearch')?.value||'').toLowerCase();let mode=document.getElementById('colMode')?.value||'all';let ids=orders[k].filter(i=>decks[k][i][0].toLowerCase().includes(search));if(k==='colloquium'&&mode==='unanswered')ids=ids.filter(i=>!known[k].has(i));let idx=indices[k]%Math.max(ids.length,1);let el=document.getElementById(k+'Card');if(!ids.length){el.innerHTML='<div class="qa">По этому запросу ничего не найдено.</div>';return}let id=ids[idx],item=decks[k][id];el.innerHTML=`<div class="qa"><span class="tag">${k==='colloquium'?'Вопрос для коллоквиума':'Дополнительный вопрос'}</span><div class="question">${item[0]}</div><button class="btn" onclick="this.nextElementSibling.classList.toggle('show');this.textContent=this.textContent==='Показать ответ'?'Скрыть ответ':'Показать ответ'">Показать ответ</button><div class="answer"><strong>Вариант ответа:</strong><br>${item[1].replaceAll('\n','<br>')}</div><div class="self"><span class="smallnote">Как получилось ответить?</span><button class="btn light" onclick="qaMark('${k}',${id},true)">Ответила ✓</button><button class="btn outline" onclick="qaMark('${k}',${id},false)">Нужно повторить</button></div></div><div class="card-actions"><button class="btn outline" onclick="qaMove('${k}',-1)">← Назад</button><button class="btn" onclick="qaMove('${k}',1)">Следующий вопрос →</button></div>`;el.querySelector('.answer').addEventListener('transitionend',()=>{});el.querySelector('.btn').addEventListener('click',()=>el.querySelector('.self').classList.toggle('show'));document.getElementById(k+'Count').textContent=`Вопрос ${idx+1} из ${ids.length} · Отмечено: ${known[k].size}`;document.getElementById(k+'Progress').style.width=(known[k].size/decks[k].length*100)+'%';}
+function qaMove(k,d){indices[k]=(indices[k]+d+decks[k].length)%decks[k].length;renderQA(k)}
+function qaMark(k,id,yes){if(yes)known[k].add(id);else known[k].delete(id);renderQA(k)}
+['terms','organs'].forEach(update);['colloquium','extra'].forEach(renderQA);
+</script>
+</body></html>
